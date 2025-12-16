@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VVCE Student Survey Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            background-color: #ffffff;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h3 {
+            text-align: center;
+            color: #003366;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .radio-group, .checkbox-group {
+            margin-top: 8px;
+        }
+
+        .radio-group input,
+        .checkbox-group input {
+            width: auto;
+            margin-right: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #003366;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0059b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Vidyavardhaka College of Engineering</h1>
+        <h3>Student Feedback Survey</h3>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>USN</label>
+            <input type="text" placeholder="Enter your USN" required>
+
+            <label>Department</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>ISE</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+
+            <label>Year of Study</label>
+            <select required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <label>How satisfied are you with the teaching quality?</label>
+            <div class="radio-group">
+                <input type="radio" name="teaching"> Excellent<br>
+                <input type="radio" name="teaching"> Good<br>
+                <input type="radio" name="teaching"> Average<br>
+                <input type="radio" name="teaching"> Poor
+            </div>
+
+            <label>Facilities you use</label>
+            <div class="checkbox-group">
+                <input type="checkbox"> Library<br>
+                <input type="checkbox"> Labs<br>
+                <input type="checkbox"> Sports<br>
+                <input type="checkbox"> Hostel
+            </div>
+
+            <label>Any Suggestions</label>
+            <textarea rows="4" placeholder="Enter your suggestions here"></textarea>
+
+            <button type="submit">Submit Survey</button>
+        </form>
+    </div>
+
+</body>
+</html>
